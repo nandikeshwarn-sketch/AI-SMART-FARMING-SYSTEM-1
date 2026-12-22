@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-50: #effaf3;
+  --color-brand-100: #d8f2e1;
+  --color-brand-200: #b2e4c4;
+  --color-brand-500: #1b8a4b;
+  --color-brand-600: #156f3c;
+  --color-brand-700: #115831;
+  --color-brand-800: #0f4628;
+  --color-brand-900: #0d3a21;
+  --color-canvas: #f8faf8;
+  --color-surface: #ffffff;
+  --color-line: #e2e8e3;
+  --color-ink: #122017;
+  --color-ink-muted: #526358;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

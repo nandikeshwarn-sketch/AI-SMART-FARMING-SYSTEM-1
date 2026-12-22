@@ -1,0 +1,6 @@
+{
+  "name": "KrishiMitra — Smart Farming System",
+  "description": "AI-based smart farming platform with multilingual Gemini RAG chatbot, crop recommendation, live weather monitoring, farmer document vault, community forum, verified government schemes, and Agmarknet mandi price integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
